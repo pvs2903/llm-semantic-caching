@@ -1,0 +1,71 @@
+query_a,query_b,label,category,score
+Cancel my order,Don't cancel my order,0,hard_negative,0.9571
+Is the store open today?,Is the store open tomorrow?,0,hard_negative,0.9528
+How do I reset my password?,I forgot my password. How can I change it?,1,paraphrase,0.8927
+How do I cancel my subscription?,I want to stop my subscription,1,paraphrase,0.8789
+How do I reset my password?,Steps to reset password,1,paraphrase,0.8776
+Do you ship internationally?,Do you offer overseas shipping?,1,paraphrase,0.8547
+How do I delete my account?,I want to permanently remove my account,1,paraphrase,0.8161
+How do I delete my account?,How can I close my account?,1,paraphrase,0.8086
+How do I reset my password?,I can't log in because I don't remember my password,1,paraphrase,0.7883
+How do I cancel my subscription?,How do I renew my subscription?,0,hard_negative,0.7767
+How do I reset my password?,Can you help me recover my password?,1,paraphrase,0.7713
+Is there a mobile app?,Do you have an app for Android or iPhone?,1,paraphrase,0.7689
+What payment methods do you accept?,Which payment options are available?,1,paraphrase,0.7560
+I received the wrong item,I did not receive my item,0,hard_negative,0.7513
+Can I change my order after placing it?,Can I cancel my order after placing it?,0,hard_negative,0.7356
+How do I cancel my order?,How do I return my order?,0,hard_negative,0.7341
+How do I add a product to my wishlist?,How do I remove a product from my wishlist?,0,hard_negative,0.7282
+My payment failed,My payment went through twice,0,hard_negative,0.7253
+How do I change my email address?,How can I update the email on my account?,1,paraphrase,0.7214
+How do I reset my password?,How do I reset my username?,0,hard_negative,0.7022
+How do I log in?,How do I log out?,0,hard_negative,0.7002
+How do I apply a coupon code?,Where do I enter a discount code?,1,paraphrase,0.6744
+How do I cancel my subscription?,How can I end my membership?,1,paraphrase,0.6741
+Can I return a product?,What is the process to return an item?,1,paraphrase,0.6611
+Can I pay with credit card?,Can I get a refund to my credit card?,0,hard_negative,0.6566
+How long does delivery take?,What is the usual shipping time?,1,paraphrase,0.6556
+How do I cancel my subscription?,How do I upgrade my subscription?,0,hard_negative,0.6493
+What is your refund policy?,What is your return policy for damaged items?,0,hard_negative,0.6462
+How long does delivery take?,When will my order arrive?,1,paraphrase,0.6357
+What is your refund policy?,Can I get a refund if I'm not satisfied?,1,paraphrase,0.6339
+How do I contact customer support?,What is your customer care phone number?,1,paraphrase,0.6316
+How can I track my order?,Where can I see my order status?,1,paraphrase,0.6315
+How do I contact customer support?,How can I talk to a support agent?,1,paraphrase,0.6234
+How can I track my order?,How do I check the delivery status of my order?,1,paraphrase,0.6091
+How do I change my email address?,I want to use a different email for login,1,paraphrase,0.6025
+How do I delete my account?,How do I create an account?,0,hard_negative,0.5852
+Is shipping free?,Is returning free?,0,hard_negative,0.5852
+How do I change my email address?,How do I change my phone number?,0,hard_negative,0.5636
+Can I return a product?,I want to send back something I bought,1,paraphrase,0.5565
+What is your refund policy?,How do I get my money back?,1,paraphrase,0.5510
+How do I change my email address?,How do I change my delivery address?,0,hard_negative,0.5472
+Do you ship internationally?,Can you deliver outside India?,1,paraphrase,0.5465
+What are your customer care hours?,When is customer support available?,1,paraphrase,0.5268
+How do I cancel my order?,How do I track my order?,0,hard_negative,0.5225
+What are your customer care hours?,What time does your helpdesk open?,1,paraphrase,0.5214
+How do I delete my account?,How do I delete my order history?,0,hard_negative,0.5067
+Do you ship internationally?,Do you ship on Sundays?,0,hard_negative,0.5041
+Is my payment information secure?,Do you store my card details safely?,1,paraphrase,0.4957
+What are your customer care hours?,Is support open on weekends?,1,paraphrase,0.4563
+What payment methods do you accept?,Can I pay with UPI or credit card?,1,paraphrase,0.4497
+How do I reset my password?,How do I change my email address?,0,different_topic,0.4398
+What is your refund policy?,What is your privacy policy?,0,hard_negative,0.4252
+Is there a mobile app?,Can I use your service on my phone?,1,paraphrase,0.3926
+How long does delivery take?,How long does a refund take?,0,hard_negative,0.3536
+How can I track my order?,Where is my package right now?,1,paraphrase,0.3369
+What is your refund policy?,What are your customer care hours?,0,different_topic,0.2962
+How can I track my order?,What payment methods do you accept?,0,different_topic,0.2425
+How do I cancel my subscription?,Is there a mobile app?,0,different_topic,0.1472
+How do I reset my password?,Is there a mobile app?,0,different_topic,0.1433
+How can I track my order?,How do I delete my account?,0,different_topic,0.1423
+Can I return a product?,How do I reset my password?,0,different_topic,0.1362
+Is there a mobile app?,What is your refund policy?,0,different_topic,0.1240
+How do I reset my password?,What are your customer care hours?,0,different_topic,0.1141
+How do I apply a coupon code?,Is support open on weekends?,0,different_topic,0.0934
+How do I contact customer support?,Do you ship internationally?,0,different_topic,0.0809
+How do I change my email address?,Where is my package right now?,0,different_topic,0.0755
+Do you ship internationally?,How do I apply a coupon code?,0,different_topic,0.0645
+What payment methods do you accept?,How do I change my email address?,0,different_topic,0.0481
+How do I delete my account?,How long does delivery take?,0,different_topic,-0.0183
+Is my payment information secure?,How long does delivery take?,0,different_topic,-0.0381

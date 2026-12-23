@@ -1,2 +1,8 @@
 fastapi
 uvicorn
+pydantic
+numpy
+sentence-transformers
+requests
+pytest
+httpx
